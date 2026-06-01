@@ -1,0 +1,48 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap');
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: 'DM Sans', 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #0a0e1a 0%, #0d1b2e 50%, #091428 100%);
+  min-height: 100vh;
+  color: #e8edf5;
+}
+
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #2a4a7f; border-radius: 2px; }
+
+.tab-btn { transition: all 0.2s; }
+.tab-btn.active { background: linear-gradient(135deg, #1a6cf5, #0d4fc2) !important; color: #fff !important; box-shadow: 0 4px 15px rgba(26,108,245,0.35); }
+.tab-btn:not(.active) { background: rgba(255,255,255,0.04); color: #8899bb; }
+.tab-btn:hover:not(.active) { background: rgba(255,255,255,0.08) !important; color: #c8d8f0 !important; }
+
+.college-card { transition: all 0.25s; cursor: pointer; }
+.college-card:hover { transform: translateY(-2px); border-color: #2a5cb8 !important; }
+.college-card.expanded { border-color: #1a6cf5 !important; }
+
+.quick-btn { transition: all 0.2s; }
+.quick-btn:hover { background: rgba(26,108,245,0.15) !important; border-color: #1a6cf5 !important; transform: translateX(3px); }
+
+.send-btn { transition: all 0.2s; }
+.send-btn:hover:not(:disabled) { transform: scale(1.05); box-shadow: 0 4px 20px rgba(26,108,245,0.5); }
+.send-btn:disabled { opacity: 0.4; }
+
+.msg-bubble { animation: fadeSlide 0.3s ease-out; }
+@keyframes fadeSlide { from { opacity:0; transform: translateY(10px); } to { opacity:1; transform: translateY(0); } }
+
+.filter-chip { transition: all 0.2s; cursor: pointer; }
+.filter-chip.active { background: #1a6cf5 !important; color: #fff !important; }
+.filter-chip:not(.active) { background: rgba(255,255,255,0.05); color: #8899bb; }
+.filter-chip:hover:not(.active) { background: rgba(255,255,255,0.1) !important; }
+
+.stat-row { display: flex; justify-content: space-between; padding: 6px 0; border-bottom: 1px solid rgba(255,255,255,0.04); }
+.stat-row:last-child { border: none; }
+
+.typing-dot { animation: blink 1.4s infinite; }
+.typing-dot:nth-child(2) { animation-delay: 0.2s; }
+.typing-dot:nth-child(3) { animation-delay: 0.4s; }
+@keyframes blink { 0%,80%,100% { opacity:0; } 40% { opacity:1; } }
+
+textarea:focus, input:focus { outline: none; }
